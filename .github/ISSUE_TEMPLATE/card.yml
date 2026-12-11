@@ -1,0 +1,79 @@
+name: 鎻愪氦涓€寮犵粡楠屽崱
+description: 鎶婁綘韪╄繃鐨勫潙鎴栭獙璇佽繃鐨勫仛娉曟彁浜ゅ埌 DSH 缁忛獙鍗＄ぞ鍖哄簱锛?0 椤瑰叏蹇呭～锛?title: "[card] "
+labels: ["card-submission"]
+body:
+  - type: input
+    id: card_name
+    attributes:
+      label: 鍗″悕
+      description: 涓€鍙ヨ瘽璇存竻鐜拌薄锛涘啓浠诲姟閲屼細鍑虹幇鐨勮娉曪紝涓嶅彧鍐欍€屾姤閿欍€嶃€?      placeholder: 渚嬶細鎻掍欢閲嶈浇涓嶅埛 ESM 缂撳瓨
+    validations:
+      required: true
+
+  - type: dropdown
+    id: card_type
+    attributes:
+      label: 绫诲瀷
+      description: trap = 韪╁潙锛泂pell = 鍙墽琛屽仛娉曘€?      options:
+        - trap锛堣俯鍧戯級
+        - spell锛堝彲鎵ц鍋氭硶锛?      default: 0
+    validations:
+      required: true
+
+  - type: textarea
+    id: trigger
+    attributes:
+      label: 瑙﹀彂
+      description: 浠€涔堢幇璞?/ 鎶ラ敊鍘熸枃浼氶亣鍒帮紱1鈥? 琛屻€?      placeholder: 鏀瑰畬鎻掍欢浠ｇ爜鍚庤涓烘病鍙橈紱disable鈫抏nable 浠嶆槸鏃ч€昏緫銆?    validations:
+      required: true
+
+  - type: textarea
+    id: applies_when
+    attributes:
+      label: 閫傜敤鏉′欢
+      description: 3鈥? 鏉★紝姣忚涓€鏉★細鍦ㄤ粈涔堢幆澧?/ 鐗堟湰 / 鍛戒护涓嬫垚绔嬨€?      placeholder: DSH Desktop 鏈湴鎻掍欢\nNode ESM 杩涚▼绾х紦瀛榎n鏀圭殑鏄?lib/*.js
+    validations:
+      required: true
+
+  - type: textarea
+    id: not_when
+    attributes:
+      label: 涓嶉€傜敤
+      description: 3鈥? 鏉★紝姣忚涓€鏉★細浠€涔堟儏鍐典笅鍒敤杩欏紶鍗°€?      placeholder: 鍙敼閰嶇疆涓嶆敼浠ｇ爜\n鐢ㄧ殑鏄繙绋嬫彃浠跺競鍦虹増鏈琝n娌℃湁閲嶅惎鏉冮檺
+    validations:
+      required: true
+
+  - type: textarea
+    id: first_choice
+    attributes:
+      label: 棣栭€?      description: 鍙洿鎺ュ鍒剁殑鍛戒护 / 鍙傛暟 / 姝ラ锛涘姝?SOP 鍐欍€屽幓鍔犺浇 xxx skill銆嶃€?      placeholder: 閲嶅惎 DSH锛堜笉鏄彧 toggle 鎻掍欢锛夛紝閲嶅惎鍚庤皟鐢ㄥ伐鍏烽獙璇佽繑鍥炲€笺€?    validations:
+      required: true
+
+  - type: textarea
+    id: never_again
+    attributes:
+      label: 鍒啀鏉?      description: 鐪熻瘯杩囧苟澶辫触鐨勫集璺?鈫?涓轰粈涔堜笉閫氾紱姣忚涓€鏉°€?      placeholder: disable鈫抏nable 閲嶈浇锝滃彧閲嶆寕娉ㄥ唽锛孍SM 妯″潡缂撳瓨涓嶅け鏁圽n鍚岀増鏈?install_bundle锝滆矾寰勪竴鏍凤紝pnpm 璁や负宸茶
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 璇佹嵁
+      description: 鎶ラ敊鍘熸枃 / 鐗堟湰 / 鏃ユ湡 / 鏉ユ簮锛涙埅鍥剧粰閾炬帴锛屼笉璐村浘锛涚鍐呴儴璺緞銆佽处鍙枫€佸瘑閽ャ€?      placeholder: 2026-12-01 dsh-session-admin actor=unknown锛岄噸鍚悗姝ｅ父銆?    validations:
+      required: true
+
+  - type: checkboxes
+    id: safety_confirm
+    attributes:
+      label: 瀹夊叏纭
+      description: 蹇呴』鍕鹃€夊悗鎵嶈兘鎻愪氦銆?      options:
+        - label: 鎴戠‘璁や笉鍚唴閮ㄨ矾寰勩€佽处鍙枫€佸瘑閽ャ€佹埧闂村彿銆佷换鍔″彿
+          required: true
+
+  - type: checkboxes
+    id: source_confirm
+    attributes:
+      label: 鏁板瓧鍑哄
+      description: 蹇呴』鍕鹃€夊悗鎵嶈兘鎻愪氦銆?      options:
+        - label: 鎴戠‘璁ゆ暟瀛?/ 缁撹鏈夊嚭澶勶紱浜屾墜杞堪宸叉爣娉?          required: true
