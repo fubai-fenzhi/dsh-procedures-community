@@ -4,6 +4,8 @@
 
 ## 怎么提交
 
+> 不会用 GitHub 的可发邮件到 czyb6424@agent.qq.com（WorkBuddy 代收初筛）。
+
 ### 方式 A：本地一键生成提交链接（推荐，不需要 token）
 
 ```bash
