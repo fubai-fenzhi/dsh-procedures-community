@@ -1,15 +1,27 @@
 # dsh-procedures-community
 
-`dsh-procedures` 的社区经验卡库：存放经维护者审核的卡，用户通过 `procedures community pull` 拉取到本地全局库。
+**`dsh-procedures` 的社区经验卡库：当前 38 张经审核的卡，一条命令拉到本地全局库。**
+把踩过的坑变成卡，报错时只注入一行提示；卡不常驻上下文。
 
-## 怎么提交
+- 主仓库（插件 + 本地卡库）：https://github.com/fubai-fenzhi/dsh-procedures
+- 安装见主仓库 README 顶部「30 秒安装」
+- AI 速查：https://github.com/fubai-fenzhi/dsh-procedures/blob/main/AI-GUIDE.md
+
+## 怎么用
+
+```bash
+procedures community pull                       # 拉社区卡到本地全局库
+procedures search "<报错原文/现象>" --dir procedures   # 按锚点检索
+```
+
+## 怎么投稿
 
 > 不会用 GitHub 的可发邮件到 czyb6424@agent.qq.com（WorkBuddy 代收初筛）。
 
 ### 方式 A：本地一键生成提交链接（推荐，不需要 token）
 
 ```bash
-node bin/procedures.mjs contribute --open
+procedures contribute --open
 ```
 
 会输出预填好的 GitHub issue 链接；浏览器打开点 **Create** 即可（需要 GitHub 账号）。
@@ -28,7 +40,7 @@ node bin/procedures.mjs contribute --open
 
 ## 卡格式
 
-见 `dsh-procedures` 仓库的 `procedures/_模板.md`：YAML frontmatter（id/title/type/anchors/triggers）+ 触发 / 首选 / 被挡时 / 别再来 / 注意。
+见主仓库的 `procedures/_模板.md`：YAML frontmatter（id/title/type/anchors/triggers）+ 触发 / 首选 / 被挡时 / 别再来 / 注意。
 
 ## 给 AI / Agent 的贡献指南
 
