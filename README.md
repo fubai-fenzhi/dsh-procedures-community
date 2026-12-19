@@ -4,7 +4,7 @@
 把踩过的坑变成卡，报错时只注入一行提示；卡不常驻上下文。
 
 - 主仓库（插件 + 本地卡库）：https://github.com/fubai-fenzhi/dsh-procedures
-- 安装见主仓库 README 顶部「30 秒安装」
+- 安装：dsh plugin --profile web add dsh-procedures（DSH 桌面 → 插件管理里搜 dsh-procedures）；详见主仓库 README 顶部「30 秒安装」
 - AI 速查：https://github.com/fubai-fenzhi/dsh-procedures/blob/main/AI-GUIDE.md
 
 ## 怎么用
